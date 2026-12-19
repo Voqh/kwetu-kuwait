@@ -427,6 +427,7 @@
 
 
 
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -439,7 +440,7 @@
     "addressCountry": "KW",
     "addressLocality": "Kuwait"
   },
-  "numberOfRooms": 2,
+  "numberOfRooms": 3,
   "offers": [
     {
       "@type": "Offer",
@@ -456,6 +457,14 @@
       "price": 120,
       "priceCurrency": "KWD",
       "description": "I need room window with nice view"
+    },
+    {
+      "@type": "Offer",
+      "category": "Room",
+      "areaServed": "Maidan Hawally",
+      "price": 150,
+      "priceCurrency": "KWD",
+      "description": "Near tatinic bakala"
     }
   ]
 }
@@ -528,6 +537,11 @@
           <span class="board-open">1</span>
           <span class="board-status board-status--few-left">FEW LEFT</span>
         </div>
+<div class="board-row" data-area="Maidan Hawally">
+          <span>Maidan Hawally</span>
+          <span class="board-open">1</span>
+          <span class="board-status board-status--few-left">FEW LEFT</span>
+        </div>
 </div>
         <div class="board-foot">Listings self-expire after 30 days &middot; board refreshes live &middot; scroll for more areas</div>
       </div>
@@ -570,6 +584,11 @@
         </button>
 <button class="area-chip area-chip--few-left" data-area="Jahra">
           <span class="area-name">Jahra</span>
+          <span class="area-status">1 open</span>
+          <span class="area-badge">few left</span>
+        </button>
+<button class="area-chip area-chip--few-left" data-area="Maidan Hawally">
+          <span class="area-name">Maidan Hawally</span>
           <span class="area-status">1 open</span>
           <span class="area-badge">few left</span>
         </button>
@@ -1264,11 +1283,12 @@
 
 
 
+
 <script type="application/json" id="prerender-data">
 {
-  "listings": [{"id":"b2495b6e-da1c-4fb6-bd34-7b848a635c0f","area":"Salmiya","block":"Any","type":"Partition","rent_kwd":70,"description":"Near bus stop"},{"id":"bcaebaa7-61a5-445c-a5a4-1c5d87689791","area":"Jahra","block":"Block 1","type":"Room","rent_kwd":120,"description":"I need room window with nice view"}],
-  "areaStats": {"Salmiya":1,"Jahra":1},
-  "renderedAt": "2026-12-19T14:34:32.477Z"
+  "listings": [{"id":"b2495b6e-da1c-4fb6-bd34-7b848a635c0f","area":"Salmiya","block":"Any","type":"Partition","rent_kwd":70,"description":"Near bus stop"},{"id":"bcaebaa7-61a5-445c-a5a4-1c5d87689791","area":"Jahra","block":"Block 1","type":"Room","rent_kwd":120,"description":"I need room window with nice view"},{"id":"ef514399-94c0-459b-8cf5-654dd2bc1ba2","area":"Maidan Hawally","block":"Yathrib street","type":"Room","rent_kwd":150,"description":"Near tatinic bakala"}],
+  "areaStats": {"Salmiya":1,"Jahra":1,"Maidan Hawally":1},
+  "renderedAt": "2026-12-19T18:47:24.011Z"
 }
 </script>
 </body>
